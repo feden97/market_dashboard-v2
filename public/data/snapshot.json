@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-01T09:30:41.743285Z",
+  "built_at": "2026-12-02T16:20:38.481561Z",
   "argentina_macro": {
     "ipc_history": {
       "1943-03": 0.016,
@@ -1008,9 +1008,9 @@
       "2026-10": 0.022000000000000002
     },
     "riesgo_pais": {
-      "valor": 960,
-      "fecha": "27-11-2026",
-      "variacion": -10.03
+      "valor": 985,
+      "fecha": "30-11-2026",
+      "variacion": 2.6
     },
     "holidays": [
       "07-12-2026 - Puente turístico no laborable",
@@ -4049,12 +4049,21 @@
     },
     {
       "date": "01-12-2026",
-      "ccl": 1751.3,
-      "mep": 1661.9,
-      "blue": 1695.0,
-      "oficial": 1625.0,
+      "ccl": 1752.6,
+      "mep": 1668.4,
+      "blue": 1680.0,
+      "oficial": 1630.0,
       "usdt": 1730.0,
-      "mayorista": 1605.0
+      "mayorista": 1610.0
+    },
+    {
+      "date": "02-12-2026",
+      "ccl": 1752.6,
+      "mep": 1668.4,
+      "blue": 1680.0,
+      "oficial": 1630.0,
+      "usdt": 1729.0,
+      "mayorista": 1610.0
     }
   ]
 }
