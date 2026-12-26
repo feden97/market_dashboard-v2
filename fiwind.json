@@ -1,4 +1,4 @@
-{"version": 1, "source": "https://criptoya.com/api/fiwind/usdt/usd", "interval_seconds": 3600, "updated_at": 1798253960, "quotes": [
+{"version": 1, "source": "https://criptoya.com/api/fiwind/usdt/usd", "interval_seconds": 3600, "updated_at": 1798279040, "quotes": [
 {"time":1793991703,"bid":1.055,"ask":1.063},
 {"time":1794004645,"bid":1.049,"ask":1.06},
 {"time":1794019581,"bid":1.049,"ask":1.06},
@@ -145,5 +145,6 @@
 {"time":1798194641,"bid":1.05,"ask":1.058},
 {"time":1798220705,"bid":1.05,"ask":1.058},
 {"time":1798239275,"bid":1.05,"ask":1.058},
-{"time":1798253960,"bid":1.05,"ask":1.058}
+{"time":1798253960,"bid":1.05,"ask":1.058},
+{"time":1798279040,"bid":1.05,"ask":1.058}
 ]}
